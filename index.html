@@ -248,11 +248,8 @@ header h2 {
   </div>
 </div>
 
-<!-- Design from: https://static.collectui.com/shots/3671744/musicloud-revolutionary-app-for-music-streaming-large -->
 </body>
 <script>
-    // Một số bài hát có thể bị lỗi do liên kết bị hỏng. Vui lòng thay thế liên kết khác để có thể phát
-// Some songs may be faulty due to broken links. Please replace another link so that it can be played
 
 const $ = document.querySelector.bind(document);
 const $$ = document.querySelectorAll.bind(document);
@@ -282,11 +279,60 @@ const app = {
   // config: JSON.parse(localStorage.getItem(PlAYER_STORAGE_KEY)) || {},
   songs: [
     {
-      name: "Name",
-      singer: "Siger",
-      path: "C:\html_css_js\mp3\mp3\yt1s.com -  Theo Em Về Nhà  Ngọc Mai x CaoTri  Lofi Lyrics.mp3",
-      image: "https://i.ytimg.com/vi/jTLhQf5KJSc/maxresdefault.jpg"
+      name: "Theo Em Về Nhà",
+      singer: "Mai",
+      path: "mp3/yt1s.com -  Theo Em Về Nhà  Ngọc Mai x CaoTri  Lofi Lyrics.mp3",
+      image: "img/theoemvenha.jpg"
     },
+    {
+      name: "AI MANG CÔ ĐƠN ĐI",
+      singer: "APJ",
+      path: "mp3/yt1s.com - AI MANG CÔ ĐƠN ĐI  ICM x APJ  OFFICIAL AUDIO.mp3",
+      image: "img/aimangcodondi.jpg"
+    },
+    {
+      name: "鬼滅の刃遊郭編",
+      singer: "Aimer残響散歌MUSIC",
+      path: "mp3/yt1s.com - Aimer残響散歌MUSIC VIDEOテレビアニメ鬼滅の刃遊郭編オープニングテーマ.mp3",
+      image: "img/yukaku.jpg"
+    },
+    {
+      name: "KẺ PHÀM PHU",
+      singer: "HOÀNG Y NHUNG",
+      path: "mp3/yt1s.com - KẺ PHÀM PHU  HOÀNG Y NHUNG  OFFICIAL MUSIC VIDEO.mp3",
+      image: "img/kephamphu.jpg"
+    },
+    {
+      name: "心臓を捧げよ",
+      singer: "進撃の巨人",
+      path: "mp3/yt1s.com - MAD1期完結編前編までを心臓を捧げよで振り返る進撃の巨人.mp3",
+      image: "img/shinzosasageyo.jpg"
+    },
+    {
+      name: "TVアニメ東京喰種",
+      singer: "ノンテロップスペシャル版",
+      path: "mp3/yt1s.com - ノンテロップスペシャル版　TVアニメ東京喰種トーキョーグールオープニング映像 TK from 凛として時雨unravel.mp3",
+      image: "img/tokyoguru.webp"
+    },
+    {
+      name: "二千年 若しくは 二万年後の君へ",
+      singer: "進撃の巨人",
+      path: "mp3/yt1s.com - 二千年 若しくは 二万年後の君へ.mp3",
+      image: "img/2000nen.webp"
+    },
+    {
+      name: "無限城編",
+      singer: "鬼滅の刃",
+      path: "mp3/yt1s.com - 劇場版鬼滅の刃無限城編特報.mp3",
+      image: "img/mugenjou.webp"
+    },
+    {
+      name: "打上花火",
+      singer: "米津玄師",
+      path: "mp3/yt1s.com - 打上花火  DAOKO米津玄師フル.mp3",
+      image: "img/uchiagehanabi.jpg"
+    },
+
     
   ],
   setConfig: function (key, value) {
